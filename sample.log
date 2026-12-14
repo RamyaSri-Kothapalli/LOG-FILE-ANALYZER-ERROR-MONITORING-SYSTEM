@@ -1,0 +1,11 @@
+2026-11-27 09:10:15 INFO Auth User login successful
+2026-11-27 09:12:20 WARNING Database Connection is slow
+2026-11-27 09:15:30 ERROR Payment Payment gateway failed
+2026-11-27 09:18:45 ERROR Auth Invalid password
+2026-11-27 09:20:10 INFO User User profile updated
+2026-11-27 09:25:35 ERROR Payment Payment gateway failed
+2026-11-28 10:15:20 WARNING Server High memory usage
+2026-11-28 10:20:30 ERROR Database Database connection failed
+2026-11-28 10:25:40 INFO Auth User logout successful
+INVALID LOG LINE FOR TESTING
+2026-13-40 25:70:99 ERROR Server Invalid date and time
